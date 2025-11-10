@@ -36,9 +36,9 @@ console.log(x **= 3); // x = x ** 3 → 8
 let a = 5, b = 10, c = 5;
 
 console.log(a == c);   // true (Equal value)
-console.log(a === c);  // false (Equal value and type)
+console.log(a === c);  // true (Equal value and type)
 console.log(a != b);   // true (Not equal)
-console.log(a !== c);  // true (Not equal value or type)
+console.log(a !== c);  // false (Not equal value or type)
 console.log(a < b);    // true (Less than)
 console.log(a > b);    // false (Greater than)
 console.log(a <= 5);   // true (Less than or equal)
